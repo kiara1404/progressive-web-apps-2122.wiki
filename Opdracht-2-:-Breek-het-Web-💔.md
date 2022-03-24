@@ -15,6 +15,7 @@ Hoe navigeer je eigenlijk zonder muis of touch? [WebAIM](https://webaim.org/tech
 | `↑`/`↓` of  `→`/`←` Om door de verschillende opties te navigeren.| Radiobuttons| |
 | `↑`/`↓` om door verschillende items te navigeren. `SPATIE` voor alle opties zichtbaar| Select menu| Je kan ook een letter typen, dan krijg je de items met die letters eerst  |
 | `↑`/`↓` of `SPATIE`| Scroll| |
+|`ESC` |Sluit venster|
 
 Er zijn ook nog een paar punten waar web developers op moeten letten willen zij dat hun website accessible is;
   Navigatie volgorde.
