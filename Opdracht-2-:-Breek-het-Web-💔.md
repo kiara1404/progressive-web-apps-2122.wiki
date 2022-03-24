@@ -2,4 +2,4 @@ Je moet een website kiezen om te onderzoeken in jouw eigen groepje. De website d
 
 
 ### Muis/Trackpad/Touch
-### Content blocker
+### LocalStorage
