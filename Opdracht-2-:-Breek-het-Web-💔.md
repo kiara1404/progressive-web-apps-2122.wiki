@@ -7,7 +7,7 @@ Hoe navigeer je eigenlijk zonder muis of touch? [WebAIM](https://webaim.org/tech
 
 | **Knop**   | **Interactie** | **Notes** |
 | ----------- | ----------- | ------------
-| `TAB`     | Navigeren door elementen       | |
+| `TAB`     | Navigeren door elementen       |Belangrijk hierbij is dat de focus state duidelijk aangegeven wordt |
 | `TAB` + `SHIFT`   | Terug navigeren        | |
 | `ENTER`/`SPATIE` | Items selecteren of klikken| |
 | `ENTER`/ `SPATIE`| Button| ARIA role="button" |
