@@ -2,7 +2,21 @@ Je moet een website kiezen om te onderzoeken in jouw eigen groepje. De website d
 
 
 ### Muis/Trackpad/Touch
-#### Navigeer de website met alleen het toetsenbord
+#### Navigeer de website met alleen het toetsenbord. 
+Hoe navigeer je eigenlijk zonder muis of touch? [WebAIM](https://webaim.org/techniques/keyboard/) heeft een handige tabel onderaan hun website, hier een overzicht: 
+
+| **Knop**   | **Interactie** | **Notes** |
+| ----------- | ----------- | ------------
+| `TAB`     | Navigeren door elementen       | |
+| `TAB` + `SHIFT`   | Terug navigeren        | |
+| `ENTER`/`SPATIE` | Items selecteren of klikken| |
+| `ENTER`/ `SPATIE`| Button| |
+| `SPATIE`| Checkbox| |
+| `↑`/`↓` of  `→`/`←` Om door de verschillende opties te navigeren.| Radiobuttons| |
+| `↑`/`↓`| Select menu| |
+
+
+<!-- ARIA roles -->
 
 
 
